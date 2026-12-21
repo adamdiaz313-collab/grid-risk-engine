@@ -1,0 +1,6 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+requests>=2.32,<3
+pandas>=2.2,<4
+joblib>=1.4,<2
+pytest>=8,<10
